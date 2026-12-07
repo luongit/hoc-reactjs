@@ -1,0 +1,7 @@
+.error {
+    background-color: lightgoldenrodyellow;
+    width: 300px;
+    margin: auto;
+    color: red;
+    font-style: italic;
+}
